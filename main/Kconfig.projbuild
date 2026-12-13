@@ -1,0 +1,28 @@
+menu "PZIR Parking Monitor Configuration"
+
+    config WIFI_SSID
+        string "WiFi SSID"
+        default "WiFi ssid"
+        help
+            SSID of the WiFi network the ESP32 connects to.
+
+    config WIFI_PASSWORD
+        string "WiFi Password"
+        default "WiFi Password+"
+        help
+            WPA2 password of the WiFi network.
+
+    config AIO_USERNAME
+        string "Adafruit IO Username"
+        default "Username"
+        help
+            Your Adafruit IO account username (same as the MQTT username).
+
+    config AIO_KEY
+        string "Adafruit IO Key"
+        default "aio_XXXXXXXXXXXXXXXXXXXXXXXXXXXX"
+        help
+            Your Adafruit IO Active Key (Settings -> My Key on io.adafruit.com).
+            Used as the MQTT password. Keep this out of anything you submit or commit.
+
+endmenu
